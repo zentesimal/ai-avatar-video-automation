@@ -1,0 +1,30 @@
+{
+  "title": "I Built a Blog That Writes and Fixes Itself",
+  "titleOptions": [
+    "I Built a Blog That Writes and Fixes Itself",
+    "The Self-Healing SEO Blog That Runs on Autopilot",
+    "Get Quoted by ChatGPT: a Blog on Autopilot"
+  ],
+  "description": "How to build a blog that writes, reviews and fixes itself every day, so AI assistants like ChatGPT find your pages and quote them. An autopilot SEO blog that runs on Claude.\n\nWhen AI isn't sure about something, it searches the web and quotes the top results. If your page isn't up there, it never even gets read. This video walks through the three steps the self-healing blog runs every morning: it finds the gaps in your content (Search Console, competitors and your team), writes with your own data and grades itself on content, AI readiness and SEO, then publishes, gets crawled, and fixes live posts when they lose positions or go out of date.\n\nOpen source and free. Hand the repo to Claude and ask it to install it:\nhttps://github.com/zentesimal/automatic-seo-marketing-AI\n\n0:00 The best place to hide a dead body\n0:28 How AI picks the pages it quotes\n0:56 The hard part isn't the writing\n1:25 Step 1: Find the gaps\n1:52 Step 2: Write, then grade\n2:21 Step 3: Publish and self-heal\n2:45 What lands on my phone every morning\n2:59 Recap\n3:14 Open source and free\n\n#SEO #AISearch #AIBlogging",
+  "tags": [
+    "AI SEO",
+    "autopilot blog",
+    "self-healing blog",
+    "AI blogging",
+    "SEO automation",
+    "Claude",
+    "ChatGPT citations",
+    "AI search",
+    "GEO",
+    "generative engine optimization",
+    "blog automation",
+    "open source"
+  ],
+  "categoryId": "28",
+  "language": "en",
+  "madeForKids": false,
+  "containsSyntheticMedia": true,
+  "thumbnails": ["thumbs/thumb-A.jpg", "thumbs/thumb-B.jpg"],
+  "captions": "../mockup/renders/video3-subtitulos-en.srt",
+  "pinnedComment": "Ask ChatGPT a question about your market. Did your website show up in the answer? Tell me below."
+}

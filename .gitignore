@@ -1,0 +1,13 @@
+# Tooling
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Your own files when you use the skill inside a clone of this repo: never committed
+.env
+.env.*
+!.env.example
+profile/
+skills/avatar-video/profile/
+*.local.*
