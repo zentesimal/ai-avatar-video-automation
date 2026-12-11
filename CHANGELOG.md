@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The empty profile template (`skills/avatar-video/template/profile/`) now ships. Without it, first-run setup had nothing to copy and the README link was broken.
+
 ## 0.1.0
 
 First public release.

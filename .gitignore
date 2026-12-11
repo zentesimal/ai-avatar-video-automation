@@ -8,6 +8,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
-profile/
+/profile/
 skills/avatar-video/profile/
 *.local.*

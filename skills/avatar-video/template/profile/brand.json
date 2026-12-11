@@ -1,0 +1,14 @@
+{
+  "name": "Default",
+  "colors": {
+    "ground": "#141416",
+    "ground-2": "#1C1C20",
+    "ink": "#F4EFEA",
+    "ink-muted": "#B9B2AC",
+    "accent": "#E2725B",
+    "accent-2": "#F2B84B",
+    "highlight-text": "#2B110B"
+  },
+  "fonts": { "display": "Fraunces", "body": "Inter" },
+  "logo": ""
+}

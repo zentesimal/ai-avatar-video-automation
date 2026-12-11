@@ -1,0 +1,40 @@
+# Your profile for the avatar-video skill. Copied to ~/.avatar-video/profile/profile.yaml (or the folder in
+# $AVATAR_VIDEO_PROFILE) on the first run and filled in with you. It is yours: never committed or shared.
+# Everything the skill needs to know about YOU lives here, so the rest of the skill stays generic.
+
+presenter:
+  name: '' # shown on the name card, if you want one ('' = no name card)
+  language: en # language of the videos (the skill talks to you in yours)
+
+avatar: # one entry per camera you use; ids come from HeyGen (list_avatar_looks)
+  provider: heygen # heygen through its MCP, or heygen-by-hand (AI Studio in the browser)
+  cameras:
+    A: { look_id: '', name: '', angle: front } # front, looking into the lens
+    B: { look_id: '', name: '', angle: three-quarter } # 30 to 45 degrees to one side
+  studios: {} # optional named pairs, e.g. dark: { A: "<look id>", B: "<look id>" }
+  notes: [] # what you learned about your looks (outfit, framing, what doesn't exist)
+
+voice:
+  default: ask # ask | record | heygen | elevenlabs | fish
+  heygen_voice_id: ''
+  elevenlabs_voice_id: ''
+  fish_reference_id: ''
+  speed: 0.94
+  notes: [] # e.g. "more pitch variance at sentence starts", an EQ you liked
+
+brand:
+  default: brand.json # file in this folder used by the edit (colors and fonts); others in brands/
+
+copy_rules: [] # rules for every on-screen text, title and description, e.g. words to avoid
+
+keys: # how API keys reach the scripts; never pasted in the chat
+  method: env # env (environment or a .env file) or a secrets manager that injects them
+  run_prefix: '' # e.g. "op run --" or another wrapper, if you use one
+
+# credit adds one line to the descriptions the skill writes: "Made with ai-avatar-video-automation
+# (open source): <repo link>". false removes it.
+credit: true
+
+defaults:
+  destinations: [] # what you usually publish to, offered first at the start question
+  script_style: '' # a style from references/script-styles.md, or '' to ask every time
